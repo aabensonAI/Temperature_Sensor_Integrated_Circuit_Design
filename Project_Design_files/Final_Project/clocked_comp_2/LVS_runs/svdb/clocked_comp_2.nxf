@@ -1,0 +1,35 @@
+# XXXX: Net Cross Reference (nxf) (File format 1)
+# XXXX: Layout Primary clocked_comp_2
+# XXXX: End of header.
+% MN 4 MN 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% MP 4 MP 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% clocked_comp_2 6 clocked_comp_2 6 
+0 7 0 net9
+0 6 0 net1
+0 3 0 net5
+0 10 0 net2
+0 11 0 net6
+0 2 0 Vom
+0 8 0 net3
+0 9 0 net4
+0 14 0 net7
+0 VDD 0 VDD
+0 X39/B_tapRight 0 VDD
+0 X54/B_tapLeft 0 VDD
+0 X53/B_tapLeft 0 VDD
+0 X51/B_tapLeft 0 VDD
+0 X47/B 0 VDD
+0 X40/B_tapRight 0 VDD
+0 VSS 0 VSS
+0 Vim 0 Vim
+0 Vip 0 Vip
+0 Vout 0 Vout
+0 clock 0 clock

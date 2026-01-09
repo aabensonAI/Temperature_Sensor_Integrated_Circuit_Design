@@ -1,0 +1,10 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary Dflip_flop_RS_S
+VSS 3 VSS 38115 3180 metal1_conn
+Clear_bar 1 Clear_bar 1220 6520 metal1_conn
+Preset_bar 4 Preset_bar 1220 45250 metal1_conn
+Q 7 Q 84560 36080 metal1_conn
+Q_bar 8 Q_bar 84560 16710 metal1_conn
+clock 2 clock 1220 29120 metal1_conn
+VDD 5 VDD 40975 48120 metal1_conn
+Data 11 Data 1220 13810 metal1_conn

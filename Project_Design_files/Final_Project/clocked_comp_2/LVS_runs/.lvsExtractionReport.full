@@ -1,0 +1,65 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : clocked_comp_2.rep
+ERC Summary File         : clocked_comp_2.sum
+LVS Comparison Report    : clocked_comp_2.rep.cls
+LVS Softchk Report       : clocked_comp_2.softchk
+Layout Name              : /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs/clocked_comp_2.gds ("clocked_comp_2")
+User Name                : aabenson
+Creation Time            : Fri Nov 21 14:30:46 2025
+Current directory        : /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs
+PVS Version              : 22.22-s005 Thu Jun 29 17:49:16 PDT 2023
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)
+
+Warnings and errors of connectivity for cell "nmos1v_CDNS_763757045623"
+-----------------------------------------------------------------------
+
+[WARN] Different labels for net 1, it is assigned to "B":
+    [1] Label "B" on layer 1064(metal1_conn_text) at (-0.150, 0.090)
+    [2] Label "S_source_0" on layer 1064(metal1_conn_text) at (-0.150, 0.090)
+
+
+Warnings and errors of connectivity for cell "pmos1v_CDNS_763757045624"
+-----------------------------------------------------------------------
+
+[WARN] Different labels for net 1, it is assigned to "B":
+    [1] Label "B" on layer 1064(metal1_conn_text) at (-0.150, 0.400)
+    [2] Label "B" on layer 10645(nwell_conn_text) at (-0.048, 0.400)
+    [3] Label "B" on layer 10765(nwell_label) at (-0.048, 0.400)
+    [4] Label "B" on layer 10875(nwell_pin) at (-0.048, 0.400)
+    [5] Label "S_source_0" on layer 1064(metal1_conn_text) at (-0.150, 0.400)
+
+
+Clean cell list (added by extraction report parser )
+ for cell "M1_PO_CDNS_763757045620"
+ for cell "M2_M1_CDNS_763757045621"
+ for cell "clocked_comp_2"
+ for cell "invertor"
+ for cell "nmos1v_CDNS_7637570456212"
+ for cell "nmos1v_CDNS_7637570456213"
+ for cell "nmos1v_CDNS_763757045622"
+ for cell "nmos1v_CDNS_763757045625"
+ for cell "nmos1v_CDNS_763757045628"
+ for cell "pmos1v_CDNS_763757045620"
+ for cell "pmos1v_CDNS_763757045621"
+ for cell "pmos1v_CDNS_7637570456210"
+ for cell "pmos1v_CDNS_7637570456211"
+ for cell "pmos1v_CDNS_763757045626"
+ for cell "pmos1v_CDNS_763757045627"
+ for cell "pmos1v_CDNS_763757045629"

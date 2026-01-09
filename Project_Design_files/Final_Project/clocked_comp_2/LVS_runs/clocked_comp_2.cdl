@@ -1,0 +1,51 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Nov 21 14:30:44 2025 *
+***********************************************************
+
+
+*pvsViewList = auLvs schematic
+*pvsStopList = ("auLvs")
+*pvsSimName  = auLvs
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+
+
+.subckt invertor A VDD VSS Y
+*PVSCELL netlisted from project1 invertor schematic
+  MNM0 Y A VSS VSS g45n1svt m=1 l=45n w=180n
+  MPM0 Y A VDD VDD g45p1svt m=1 l=45n w=800n
+.ends invertor
+
+
+.subckt clocked_comp_2 VDD VSS Vim Vip Vout clock
+*PVSCELL netlisted from Final_Project clocked_comp_2 schematic
+  MNM17 net9 clock VSS VSS g45n1svt m=1 l=45n w=180n
+  MNM18 net1 net5 net2 VSS g45n1svt m=1 l=45n w=180n
+  MNM19 net6 Vom net2 VSS g45n1svt m=1 l=45n w=180n
+  MNM20 net2 net1 VSS VSS g45n1svt m=1 l=45n w=180n
+  MNM3 Vom net5 net3 VSS g45n1svt m=1 l=45n w=180n
+  MNM4 net5 Vom net4 VSS g45n1svt m=1 l=45n w=180n
+  MNM5 net3 Vip net9 VSS g45n1svt m=1 l=45n w=180n
+  MNM7 net4 Vim net9 VSS g45n1svt m=1 l=45n w=180n
+  MPM13 Vom clock VDD VDD g45p1svt m=1 l=45n w=720n
+  MPM15 net1 net1 VDD VDD g45p1svt m=1 l=45n w=360n
+  MPM16 net6 net1 VDD VDD g45p1svt m=1 l=45n w=360n
+  MPM18 net3 clock VDD VDD g45p1svt m=1 l=45n w=720n
+  MPM19 net4 clock VDD VDD g45p1svt m=1 l=45n w=720n
+  MPM2 Vom net5 VDD VDD g45p1svt m=1 l=45n w=540n
+  MPM3 net5 Vom VDD VDD g45p1svt m=1 l=45n w=540n
+  MPM4 net5 clock VDD VDD g45p1svt m=1 l=45n w=720n
+  XI49 invertor $PINS A=net6 VDD=VDD VSS=VSS Y=net7
+  XI50 invertor $PINS A=net7 VDD=VDD VSS=VSS Y=Vout
+.ends clocked_comp_2
+
+
+***********************************************************
+*             Completed at Nov 21 14:30:44 2025           *
+***********************************************************

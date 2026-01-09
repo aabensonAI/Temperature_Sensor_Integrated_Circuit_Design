@@ -1,0 +1,7 @@
+cell: "SAR"
+selected net: "VSS"
+rejected nets: "39" "43" 
+contact layer:  "ptap"
+lower layer: "psubstrate"
+upper layer:  "pdiff_conn"
+command:  "sconnect pdiff_conn psubstrate -by ptap"

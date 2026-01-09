@@ -1,0 +1,52 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary Dflip_flop_RS_S
+% M2_M1_CDNS_765234503130 1
+% M2_M1_CDNS_765234503131 1
+% M2_M1_CDNS_765234503132 1
+% M2_M1_CDNS_765234503133 1
+% M1_PO_CDNS_765234503134 1
+% nmos1v_CDNS_765234503130 4
+1 D_drain_1
+2 B_tapRight
+% pmos1v_CDNS_765234503131 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% pmos1v_CDNS_765234503132 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% nmos1v_CDNS_765234503133 4
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% invertor 4
+1 A
+2 VDD
+3 VSS
+4 Y
+% nmos1v_CDNS_765234503135 4
+1 B_tapLeft
+2 S_source_0
+% pmos1v_CDNS_765234503136 4
+1 S_source_0
+4 B
+% pmos1v_CDNS_765234503137 5
+1 S_source_0
+5 B
+% 3_input_NAND_GATE 8
+1 VDD
+2 B
+3 C
+4 A
+5 VSS
+6 Y
+% Dflip_flop_RS_S 8
+1 Clear_bar
+2 clock
+3 VSS
+4 Preset_bar
+5 VDD
+7 Q
+8 Q_bar
+11 Data

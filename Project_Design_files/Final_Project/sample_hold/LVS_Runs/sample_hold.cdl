@@ -1,0 +1,64 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Nov 19 16:38:35 2025 *
+***********************************************************
+
+
+*pvsViewList = auLvs schematic
+*pvsStopList = ("auLvs")
+*pvsSimName  = auLvs
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+
+
+.subckt op_amp VDD VSS Vm Vout Vp
+*PVSCELL netlisted from midterm op_amp schematic
+  MNM0 net1 net4 net5 VSS g45n1svt m=1 l=45n w=180n
+  MNM1 Vout net4 net6 VSS g45n1svt m=1 l=45n w=180n
+  MNM11 net4 net4 net31 VSS g45n1svt m=1 l=45n w=180n
+  MNM12 net31 net31 VSS VSS g45n1svt m=1 l=45n w=180n
+  MNM13 net5 net31 VSS VSS g45n1svt m=1 l=45n w=180n
+  MNM14 net6 net31 VSS VSS g45n1svt m=1 l=45n w=180n
+  MNM3 net2 Vm net1 VSS g45n1svt m=1 l=45n w=180n
+  MNM4 net7 Vp net1 VSS g45n1svt m=1 l=45n w=180n
+  MPM0 net2 net2 VDD VDD g45p1svt m=1 l=45n w=360n
+  MPM1 net7 net2 VDD VDD g45p1svt m=1 l=45n w=360n
+  MPM2 Vout net7 VDD VDD g45p1svt m=1 l=45n w=360n
+  MPM7 net4 VSS VDD VDD g45p1svt m=1 l=45n w=360n
+  MM0 net7 Vout net7 net7 g45pcap1 m=1 l=190.0n w=190.0n
+.ends op_amp
+
+
+.subckt invertor A VDD VSS Y
+*PVSCELL netlisted from project1 invertor schematic
+  MNM0 Y A VSS VSS g45n1svt m=1 l=45n w=180n
+  MPM0 Y A VDD VDD g45p1svt m=1 l=45n w=800n
+.ends invertor
+
+
+.subckt T_Gate A VDD VSS Y ctr ctr_bar
+*PVSCELL netlisted from project1 T_Gate schematic
+  MNM0 A ctr Y VSS g45n1svt m=1 l=45n w=180n
+  MPM0 A ctr_bar Y VDD g45p1svt m=1 l=45n w=360n
+  MPM1 Y net1 VDD VDD g45p1svt m=1 l=45n w=360n
+  XI0 invertor $PINS A=Y VDD=VDD VSS=VSS Y=net1
+.ends T_Gate
+
+
+.subckt sample_hold Output VDD VSS Vin clock
+*PVSCELL netlisted from Final_Project sample_hold schematic
+  CC0 net1 VSS cap c=150p
+  XI17 op_amp $PINS VDD=VDD VSS=VSS Vm=Output Vout=Output Vp=net1
+  XI48 T_Gate $PINS A=Vin VDD=VDD VSS=VSS Y=net1 ctr=net7 ctr_bar=clock
+  XI66 invertor $PINS A=clock VDD=VDD VSS=VSS Y=net7
+.ends sample_hold
+
+
+***********************************************************
+*             Completed at Nov 19 16:38:36 2025           *
+***********************************************************

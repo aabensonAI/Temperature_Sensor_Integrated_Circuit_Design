@@ -1,0 +1,28 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : sample_hold.rep
+ERC Summary File         : sample_hold.sum
+LVS Comparison Report    : sample_hold.rep.cls
+LVS Softchk Report       : sample_hold.softchk
+Layout Name              : /home/aabenson/project1/Final_Project/sample_hold/LVS_Runs/sample_hold.gds ("sample_hold")
+User Name                : aabenson
+Creation Time            : Wed Nov 19 16:38:37 2025
+Current directory        : /home/aabenson/project1/Final_Project/sample_hold/LVS_Runs
+PVS Version              : 22.22-s005 Thu Jun 29 17:49:16 PDT 2023
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)

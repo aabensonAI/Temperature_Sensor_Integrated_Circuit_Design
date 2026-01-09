@@ -1,0 +1,26 @@
+# Placement Hierarchy File (sph)
+# 
+# 
+# 
+% invertor 4
+MNM0 MN 4
+MPM0 MP 4
+% clocked_comp_2 6
+MNM17 MN 4
+MNM18 MN 4
+MNM19 MN 4
+MNM20 MN 4
+MNM3 MN 4
+MNM4 MN 4
+MNM5 MN 4
+MNM7 MN 4
+MPM13 MP 4
+MPM15 MP 4
+MPM16 MP 4
+MPM18 MP 4
+MPM19 MP 4
+MPM2 MP 4
+MPM3 MP 4
+MPM4 MP 4
+XI49 invertor 4
+XI50 invertor 4

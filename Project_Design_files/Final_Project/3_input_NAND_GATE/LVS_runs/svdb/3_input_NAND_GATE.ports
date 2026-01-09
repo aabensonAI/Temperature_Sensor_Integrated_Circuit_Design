@@ -1,0 +1,8 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary 3_input_NAND_GATE
+C 3 C 430 500 metal1_conn
+VSS 6 VSS 4475 170 metal1_conn
+A 1 A 430 6430 metal1_conn
+VDD 4 VDD 5650 8250 metal1_conn
+B 2 B 430 2830 metal1_conn
+Y 8 Y 11900 4515 metal1_conn

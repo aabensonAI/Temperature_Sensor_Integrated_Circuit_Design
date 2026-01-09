@@ -1,0 +1,17 @@
+
+/cadence/installs/PVS222/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : Dflip_flop_RS_S_16310.db
+ECDB dir        : ./
+Top Cell        : Dflip_flop_RS_S
+CDL netlist     : /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/svdb/Dflip_flop_RS_S.net
+Layer map file  : /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/svdb/Dflip_flop_RS_S.ecdbmap
+Text map file   : /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/svdb/Dflip_flop_RS_S.ports
+Dependency map  : Dflip_flop_RS_S.lmap.perc
+Lvs file        : /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/svdb/Dflip_flop_RS_S.lvsfile
+Float net file  : .Dflip_flop_RS_S.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : Dflip_flop_RS_S_16310

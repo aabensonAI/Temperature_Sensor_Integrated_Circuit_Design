@@ -1,0 +1,10 @@
+# XXXX: Instance Cross Reference (ixf) (File format 1)
+# XXXX: Layout Primary Temp_Nmos
+# XXXX: End of header.
+% MN 4 MN 4
+% MP 4 MP 4
+% Temp_Nmos 4 Temp_Nmos 4
+0 M2 0 MNM2  
+0 M0 0 MNM4  
+0 X20/X15/M0 0 MPM0  
+0 X18/M0 0 MPM2  

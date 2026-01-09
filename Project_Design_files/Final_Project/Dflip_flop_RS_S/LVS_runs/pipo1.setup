@@ -1,0 +1,16 @@
+case	"preserve"
+convertDot	"node"
+convertPin	"geometryAndText"
+hierDepth	32
+labelCase	"preserve"
+labelDepth	32
+library	"Final_Project"
+logFile	"/home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/PIPO1.LOG"
+maxVertices	2048
+pinAttNum	0
+runDir	"/home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs"
+strmFile	"/home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/Dflip_flop_RS_S.gds"
+strmVersion	5
+techLib	"gpdk045"
+topCell	"Dflip_flop_RS_S"
+view	"layout"

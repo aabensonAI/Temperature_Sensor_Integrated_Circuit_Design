@@ -1,0 +1,7 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary sample_hold
+clock 3 clock 965 5500 metal1_conn
+VDD 6 VDD 920 15660 metal1_conn
+Vin 1 Vin 915 11085 metal1_conn
+Output 7 Output 23445 8575 metal1_conn
+VSS 4 VSS 13035 6910 metal1_conn

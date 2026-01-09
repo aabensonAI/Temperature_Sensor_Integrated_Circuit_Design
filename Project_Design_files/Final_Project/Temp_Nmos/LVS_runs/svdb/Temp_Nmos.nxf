@@ -1,0 +1,24 @@
+# XXXX: Net Cross Reference (nxf) (File format 1)
+# XXXX: Layout Primary Temp_Nmos
+# XXXX: End of header.
+% MN 4 MN 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% MP 4 MP 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% Temp_Nmos 4 Temp_Nmos 4 
+0 16 0 net1
+0 X20/X22/D_drain_1 0 net1
+0 X20/X22/B_tapLeft 0 net1
+0 11 0 net2
+0 1 0 net4
+0 VDD 0 VDD
+0 VSS 0 VSS
+0 X20/X24/B_tapLeft 0 VSS
+0 Vtemp 0 Vtemp
+0 FB_in 0 gnd!

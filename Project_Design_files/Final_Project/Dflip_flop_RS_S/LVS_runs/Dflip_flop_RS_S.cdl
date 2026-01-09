@@ -1,0 +1,53 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Dec  8 16:55:01 2025 *
+***********************************************************
+
+
+*pvsViewList = auLvs schematic
+*pvsStopList = ("auLvs")
+*pvsSimName  = auLvs
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+
+
+.subckt invertor A VDD VSS Y
+*PVSCELL netlisted from project1 invertor schematic
+  MNM0 Y A VSS VSS g45n1svt m=1 l=45n w=180n
+  MPM0 Y A VDD VDD g45p1svt m=1 l=45n w=800n
+.ends invertor
+
+
+.subckt 3_input_NAND_GATE A B C VDD VSS Y
+*PVSCELL netlisted from Final_Project 3_input_NAND_GATE schematic
+  MNM0 net2 A net1 VSS g45n1svt m=1 l=45n w=180n
+  MNM7 net1 B net3 VSS g45n1svt m=1 l=45n w=180n
+  MNM8 net3 C VSS VSS g45n1svt m=1 l=45n w=180n
+  MPM0 net2 A VDD VDD g45p1svt m=1 l=45n w=600n
+  MPM13 net2 B VDD VDD g45p1svt m=1 l=45n w=600n
+  MPM14 net2 C VDD VDD g45p1svt m=1 l=45n w=600n
+  XI2 invertor $PINS A=net2 VDD=VDD VSS=VSS Y=net4
+  XI3 invertor $PINS A=net4 VDD=VDD VSS=VSS Y=Y
+.ends 3_input_NAND_GATE
+
+
+.subckt Dflip_flop_RS_S Clear_bar Data Preset_bar Q Q_bar VDD VSS clock
+*PVSCELL netlisted from Final_Project Dflip_flop_RS_S schematic
+  XI0 3_input_NAND_GATE $PINS A=Preset_bar B=net4 C=net2 VDD=VDD VSS=VSS Y=net1
+  XI1 3_input_NAND_GATE $PINS A=net1 B=Clear_bar C=clock VDD=VDD VSS=VSS Y=net2
+  XI2 3_input_NAND_GATE $PINS A=net2 B=clock C=net4 VDD=VDD VSS=VSS Y=net3
+  XI3 3_input_NAND_GATE $PINS A=Preset_bar B=net2 C=Q_bar VDD=VDD VSS=VSS
++  Y=Q
+  XI4 3_input_NAND_GATE $PINS A=Q B=Clear_bar C=net3 VDD=VDD VSS=VSS Y=Q_bar
+  XI5 3_input_NAND_GATE $PINS A=net3 B=Clear_bar C=Data VDD=VDD VSS=VSS Y=net4
+.ends Dflip_flop_RS_S
+
+
+***********************************************************
+*             Completed at Dec  8 16:55:01 2025           *
+***********************************************************

@@ -1,0 +1,16 @@
+# XXXX: Instance Cross Reference (ixf) (File format 1)
+# XXXX: Layout Primary 3_input_NAND_GATE
+# XXXX: End of header.
+% MN 4 MN 4
+% MP 4 MP 4
+% 3_input_NAND_GATE 6 3_input_NAND_GATE 6
+0 X16/X2/M0 0 XI2/MNM0  
+0 X16/X1/M0 0 XI2/MPM0  
+0 X17/X2/M0 0 XI3/MNM0  
+0 X17/X1/M0 0 XI3/MPM0  
+0 X14/M0 0 MNM0  
+0 M0 0 MNM7  
+0 X18/M0 0 MNM8  
+0 X15/M0 0 MPM0  
+0 X20/M0 0 MPM13  
+0 X19/M0 0 MPM14 X

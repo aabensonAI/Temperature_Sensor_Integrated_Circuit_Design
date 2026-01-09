@@ -1,0 +1,31 @@
+# Placement Hierarchy File (sph)
+# 
+# 
+# 
+% invertor 4
+MNM0 MN 4
+MPM0 MP 4
+% T_Gate 6
+MNM0 MN 4
+MPM0 MP 4
+MPM1 MP 4
+XI0 invertor 4
+% op_amp 5
+MNM0 MN 4
+MNM1 MN 4
+MNM11 MN 4
+MNM12 MN 4
+MNM13 MN 4
+MNM14 MN 4
+MNM3 MN 4
+MNM4 MN 4
+MPM0 MP 4
+MPM1 MP 4
+MPM2 MP 4
+MPM7 MP 4
+MM0 M 4
+% sample_hold 5
+CC0 C 2
+XI17 op_amp 5
+XI48 T_Gate 6
+XI66 invertor 4

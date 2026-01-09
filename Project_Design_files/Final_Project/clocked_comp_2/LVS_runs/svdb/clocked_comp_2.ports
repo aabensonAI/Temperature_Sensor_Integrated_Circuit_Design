@@ -1,0 +1,8 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary clocked_comp_2
+Vout 15 Vout 25670 6440 metal1_conn
+VDD 12 VDD 11900 14080 metal1_conn
+clock 1 clock 470 9750 metal1_conn
+Vip 4 Vip 550 2790 metal1_conn
+VSS 13 VSS 8350 1320 metal1_conn
+Vim 5 Vim 470 5920 metal1_conn

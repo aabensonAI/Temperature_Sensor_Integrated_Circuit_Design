@@ -1,0 +1,28 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : 3_input_NAND_GATE.rep
+ERC Summary File         : 3_input_NAND_GATE.sum
+LVS Comparison Report    : 3_input_NAND_GATE.rep.cls
+LVS Softchk Report       : 3_input_NAND_GATE.softchk
+Layout Name              : /home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/3_input_NAND_GATE.gds ("3_input_NAND_GATE")
+User Name                : aabenson
+Creation Time            : Thu Nov 20 22:43:16 2025
+Current directory        : /home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs
+PVS Version              : 22.22-s005 Thu Jun 29 17:49:16 PDT 2023
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)

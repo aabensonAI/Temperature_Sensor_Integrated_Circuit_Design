@@ -1,0 +1,45 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : Dflip_flop_RS_S.rep
+ERC Summary File         : Dflip_flop_RS_S.sum
+LVS Comparison Report    : Dflip_flop_RS_S.rep.cls
+LVS Softchk Report       : Dflip_flop_RS_S.softchk
+Layout Name              : /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/Dflip_flop_RS_S.gds ("Dflip_flop_RS_S")
+User Name                : aabenson
+Creation Time            : Mon Dec  8 16:55:03 2025
+Current directory        : /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs
+PVS Version              : 22.22-s005 Thu Jun 29 17:49:16 PDT 2023
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)
+
+Clean cell list (added by extraction report parser )
+ for cell "3_input_NAND_GATE"
+ for cell "Dflip_flop_RS_S"
+ for cell "M1_PO_CDNS_765234503134"
+ for cell "M2_M1_CDNS_765234503130"
+ for cell "M2_M1_CDNS_765234503131"
+ for cell "M2_M1_CDNS_765234503132"
+ for cell "M2_M1_CDNS_765234503133"
+ for cell "invertor"
+ for cell "nmos1v_CDNS_765234503130"
+ for cell "nmos1v_CDNS_765234503133"
+ for cell "nmos1v_CDNS_765234503135"
+ for cell "pmos1v_CDNS_765234503131"
+ for cell "pmos1v_CDNS_765234503132"
+ for cell "pmos1v_CDNS_765234503136"
+ for cell "pmos1v_CDNS_765234503137"

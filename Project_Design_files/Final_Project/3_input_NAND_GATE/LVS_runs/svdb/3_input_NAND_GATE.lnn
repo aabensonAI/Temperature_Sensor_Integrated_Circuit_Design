@@ -1,0 +1,40 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary 3_input_NAND_GATE
+% M1_PO_CDNS_763700195300 1
+% M2_M1_CDNS_763700195301 1
+% nmos1v_CDNS_763700195300 4
+1 D_drain_1
+2 B_tapRight
+% pmos1v_CDNS_763700195301 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% pmos1v_CDNS_763700195302 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% nmos1v_CDNS_763700195303 4
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% invertor 4
+1 A
+2 VDD
+3 VSS
+4 Y
+% nmos1v_CDNS_763700195305 4
+1 B_tapLeft
+2 S_source_0
+% pmos1v_CDNS_763700195306 4
+1 S_source_0
+4 B
+% pmos1v_CDNS_763700195307 5
+1 S_source_0
+5 B
+% 3_input_NAND_GATE 6
+1 A
+2 B
+3 C
+4 VDD
+6 VSS
+8 Y

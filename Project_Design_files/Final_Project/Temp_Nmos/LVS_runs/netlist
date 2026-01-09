@@ -1,0 +1,38 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Nov 19 16:05:36 2025 *
+***********************************************************
+
+
+*pvsViewList = auLvs schematic
+*pvsStopList = ("auLvs")
+*pvsSimName  = auLvs
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+*.GLOBAL
++  gnd!
+
+
+
+
+.subckt Temp_Nmos VDD VSS Vtemp
+*PVSCELL netlisted from Final_Project Temp_Nmos schematic
+  MNM0 net1 net2 net3 VSS g45n1svt m=1 l=45n w=180n
+  MNM2 net2 net2 net4 VSS g45n1svt m=1 l=45n w=180n
+  MNM3 Vtemp Vtemp VSS VSS g45n1svt m=1 l=45n w=180n
+  MNM4 net4 net4 VSS VSS g45n1svt m=1 l=45n w=180n
+  MNM5 net3 net4 VSS VSS g45n1svt m=1 l=45n w=180n
+  MPM0 Vtemp net1 VDD VDD g45p1svt m=1 l=45n w=360n
+  MPM1 net1 net1 VDD VDD g45p1svt m=1 l=45n w=360n
+  MPM2 net2 net2 VDD VDD g45p1svt m=1 l=45n w=360n
+.ends Temp_Nmos
+
+
+***********************************************************
+*             Completed at Nov 19 16:05:36 2025           *
+***********************************************************

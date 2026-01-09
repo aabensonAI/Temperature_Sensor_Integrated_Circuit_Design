@@ -1,0 +1,17 @@
+
+/cadence/installs/PVS222/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : sample_hold_20434.db
+ECDB dir        : ./
+Top Cell        : sample_hold
+CDL netlist     : /home/aabenson/project1/Final_Project/sample_hold/LVS_Runs/svdb/sample_hold.net
+Layer map file  : /home/aabenson/project1/Final_Project/sample_hold/LVS_Runs/svdb/sample_hold.ecdbmap
+Text map file   : /home/aabenson/project1/Final_Project/sample_hold/LVS_Runs/svdb/sample_hold.ports
+Dependency map  : sample_hold.lmap.perc
+Lvs file        : /home/aabenson/project1/Final_Project/sample_hold/LVS_Runs/svdb/sample_hold.lvsfile
+Float net file  : .sample_hold.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : sample_hold_20434

@@ -1,0 +1,65 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary clocked_comp_2
+% M1_PO_CDNS_763757045620 1
+% M2_M1_CDNS_763757045621 1
+% pmos1v_CDNS_763757045620 5
+1 S_source_0
+2 D_drain_1
+3 B_tapRight
+% pmos1v_CDNS_763757045621 5
+1 S_source_0
+2 D_drain_1
+3 B_tapRight
+% nmos1v_CDNS_763757045622 4
+1 S_source_0
+2 D_drain_1
+3 B_tapRight
+% nmos1v_CDNS_763757045623 3
+1 B
+2 D_drain_1
+% pmos1v_CDNS_763757045624 4
+1 B
+2 D_drain_1
+% invertor 4
+1 A
+2 VDD
+3 VSS
+4 Y
+% nmos1v_CDNS_763757045625 4
+1 D_drain_1
+% pmos1v_CDNS_763757045626 4
+1 D_drain_1
+4 B
+% pmos1v_CDNS_763757045627 5
+1 S_source_0
+2 D_drain_1
+5 B
+% nmos1v_CDNS_763757045628 4
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% pmos1v_CDNS_763757045629 4
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% pmos1v_CDNS_7637570456210 4
+1 D_drain_1
+2 B_tapRight
+% pmos1v_CDNS_7637570456211 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% nmos1v_CDNS_7637570456212 4
+1 S_source_0
+2 D_drain_1
+3 B_tapRight
+% nmos1v_CDNS_7637570456213 4
+1 S_source_0
+2 D_drain_1
+% clocked_comp_2 6
+1 clock
+4 Vip
+5 Vim
+12 VDD
+13 VSS
+15 Vout

@@ -1,0 +1,12 @@
+SAR
+
+3_input_NAND_GATE
+	invertor
+
+Dflip_flop_RS_S
+	3_input_NAND_GATE
+
+SAR
+	M2_M1_CDNS_763751673270
+	Dflip_flop_RS_S
+

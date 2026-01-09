@@ -1,0 +1,76 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 08/17/2021 19:22 (cpgsrv12) $
+          : sub-version  IC6.1.8-64b.500.20 
+Started at: 20-Nov-2025  22:02:43
+User Name : aabenson
+Host Name : engg-helike
+Directory : /home/aabenson/project1
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+INFO (XSTRM-217): Reading the layer map file, /home/cadence/tools/GPDK045/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+INFO (XSTRM-162): You have not used the viaMap option. If the OpenAccess design has native oaVia instances, use the -viaMap option for preserving oaVia instances in a Stream Out - Stream In round trip. Using the -viaMap option improves performance and VM usage of applications using the Streamed-In design.  For details on the viaMap option, refer to the "Design Data Translator's Reference" guide for XStream.
+
+Summary of Options :
+library                                 Final_Project
+strmFile                                /home/aabenson/project1/Final_Project/SAR/LVS_runs/SAR.gds
+topCell                                 SAR
+view                                    layout
+runDir                                  /home/aabenson/project1/Final_Project/SAR/LVS_runs
+logFile                                 /home/aabenson/project1/Final_Project/SAR/LVS_runs/PIPO1.LOG
+techLib                                 gpdk045
+hierDepth                               32
+maxVertices                             2048
+layerMap                                /home/cadence/tools/GPDK045/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+userSkillFile                           /home/aabenson/project1/Final_Project/SAR/LVS_runs/strmout.il
+labelDepth                              32
+case                                    Preserve
+convertDot                              node
+convertPin                              geometryAndText
+
+INFO (XSTRM-223): 1. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_763697763030.
+INFO (XSTRM-223): 2. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_763697763031.
+INFO (XSTRM-223): 3. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_763697763032.
+INFO (XSTRM-223): 4. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_763697763033.
+INFO (XSTRM-223): 5. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_763697763034.
+INFO (XSTRM-223): 6. Translating stdVia gpdk045/M1_PO/layout as STRUCTURE M1_PO_CDNS_763697763035.
+INFO (XSTRM-223): 7. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763697763030.
+INFO (XSTRM-223): 8. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763697763031.
+INFO (XSTRM-223): 9. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_763697763032.
+INFO (XSTRM-223): 10. Translating cellView project1/invertor/layout as STRUCTURE invertor.
+INFO (XSTRM-223): 11. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_763697763033.
+INFO (XSTRM-223): 12. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763697763034.
+INFO (XSTRM-223): 13. Translating cellView Final_Project/3_input_NAND_GATE/layout as STRUCTURE 3_input_NAND_GATE.
+INFO (XSTRM-180): You have not used the objectMap option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the objectMap option to translate/preserve these objects using XStream. For details on the objectMap option, refer to the "Design Data Translator's Reference" guide for XStream.
+INFO (XSTRM-223): 14. Translating cellView Final_Project/Dflip_flop_RS_S/layout as STRUCTURE Dflip_flop_RS_S.
+INFO (XSTRM-223): 15. Translating cellView Final_Project/SAR/layout as STRUCTURE SAR.
+
+Summary of Objects Translated:
+	Scalar Instances:                       34
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  0
+	Rectangles:                             365
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           238
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               321
+	Text:                                   0
+	TextDisplay:                            0
+	Cells:                                  15
+
+Elapsed Time: 0.4s   User Time: 0.2s   CPU Time: 0.1s   Peak VM: 7004KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '0' warning(s) found.

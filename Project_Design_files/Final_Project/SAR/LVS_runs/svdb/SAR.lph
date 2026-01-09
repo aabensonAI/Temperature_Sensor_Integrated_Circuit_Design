@@ -1,0 +1,51 @@
+# Placement Hierarchy File (lph)
+# 
+# 
+# 
+% pmos1v_CDNS_763697763031 5
+M0 MP 4
+% pmos1v_CDNS_763697763034 5
+M0 MP 4
+% nmos1v_CDNS_763697763033 5
+M0 MN 4
+% invertor 5
+X1 pmos1v_CDNS_763697763031 5
+% pmos1v_CDNS_763697763030 5
+M0 MP 4
+% 3_input_NAND_GATE 11
+X17 pmos1v_CDNS_763697763030 5
+X20 invertor 5
+X21 invertor 5
+X22 nmos1v_CDNS_763697763033 5
+X23 pmos1v_CDNS_763697763034 5
+X24 pmos1v_CDNS_763697763034 5
+M0 MN 4
+M1 MN 4
+M2 MN 4
+M3 MN 4
+% Dflip_flop_RS_S 9
+X46 3_input_NAND_GATE 11
+X47 3_input_NAND_GATE 11
+X48 3_input_NAND_GATE 11
+X49 3_input_NAND_GATE 11
+X50 3_input_NAND_GATE 11
+X51 3_input_NAND_GATE 11
+% SAR 13
+X174 Dflip_flop_RS_S 9
+X175 Dflip_flop_RS_S 9
+X176 Dflip_flop_RS_S 9
+X177 Dflip_flop_RS_S 9
+X178 Dflip_flop_RS_S 9
+X179 Dflip_flop_RS_S 9
+X180 Dflip_flop_RS_S 9
+X181 Dflip_flop_RS_S 9
+X182 Dflip_flop_RS_S 9
+X183 Dflip_flop_RS_S 9
+X184 Dflip_flop_RS_S 9
+X185 Dflip_flop_RS_S 9
+X186 Dflip_flop_RS_S 9
+X187 Dflip_flop_RS_S 9
+X188 Dflip_flop_RS_S 9
+X189 Dflip_flop_RS_S 9
+X190 Dflip_flop_RS_S 9
+X191 Dflip_flop_RS_S 9

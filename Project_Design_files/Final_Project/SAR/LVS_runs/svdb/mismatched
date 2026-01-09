@@ -1,0 +1,41 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   22.22-s005
+#####  NVN Run Start                 :   Thu Nov 20 22:02:49 2025
+#####  ERC Summary File              :   SAR.sum
+#####  Extraction Report File        :   SAR.rep
+#####  Comparison Report File        :   SAR.rep.cls
+#####  Top Cell                      :   SAR  <vs>  SAR
+#####  
+#####                                :      @     @
+#####                                :       @   @ 
+#####                                :        @ @  
+#####  Run Result                    :     MISMATCH
+#####                                :        @ @  
+#####                                :       @   @ 
+#####                                :      @     @
+#####  
+#####  Run Summary                   :   [ERROR] Extraction Errors (refer to Extraction Report File)
+#####                                :   [ERROR] Connectivity Mismatches
+#####                                :   [INFO]  ERC Results: Empty
+#####  
+#####  Layout Design                 :   Final_Project SAR layout
+#####  Schematic File                :   /home/aabenson/project1/Final_Project/SAR/LVS_runs/SAR.cdl (cdl)
+#####  Rules File                    :   /home/aabenson/project1/Final_Project/SAR/LVS_runs/.technology.rul
+#####  Pin Swap File                 :   SAR.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 0s - (0s)
+#####  Extraction Exec Time          :   0h 0m 1s - (1s)
+#####  Extraction Peak Memory Usage  :   36.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 1s - (1s)                 
+#####  NVN Peak Memory Usage         :   295.75MB
+#####  LVS Total CPU Time            :   0h 0m 0s - (0s)                 
+#####  LVS Total Exec Time           :   0h 0m 2s - (2s)                 
+#####  LVS Total Peak Memory Usage   :   295.75MB
+#####  
+##############################################################################################################
+
+

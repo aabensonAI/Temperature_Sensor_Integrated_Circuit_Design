@@ -1,0 +1,10 @@
+(
+  ( nil 
+    repList  " auLvs schematic"
+    stopList " auLvs"
+  )
+  ( model
+    ("Final_Project/clocked_comp_2/schematic" "clocked_comp_2")
+    ("project1/invertor/schematic" "invertor")
+  )
+)

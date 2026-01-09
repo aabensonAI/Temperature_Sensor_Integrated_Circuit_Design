@@ -1,0 +1,59 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary sample_hold
+% M2_M1_CDNS_763591917010 1
+% M1_PO_CDNS_763591917011 1
+% pmos1v_CDNS_763591917010 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% nmos1v_CDNS_763591917011 4
+1 B_tapLeft
+2 S_source_0
+% nmos1v_CDNS_763591917012 4
+1 S_source_0
+2 D_drain_1
+3 B_botTap
+% nmos1v_CDNS_763591917013 4
+1 D_drain_1
+% pmoscap1v_CDNS_763591917014 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% nmos1v_CDNS_763591917015 4
+1 S_source_0
+2 D_drain_1
+% nmos1v_CDNS_763591917016 3
+1 B_tapLeft
+2 S_source_0
+% op_amp 13
+1 VSS
+2 Vp
+3 Vm
+4 VDD
+5 Vout
+% pmos1v_CDNS_763591917017 5
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% nmos1v_CDNS_763591917018 4
+1 B_tapLeft
+2 S_source_0
+3 D_drain_1
+% invertor 4
+1 VSS
+2 A
+3 VDD
+4 Y
+% T_Gate 7
+1 Y
+2 ctr
+3 ctr_bar
+4 A
+5 VDD
+6 VSS
+% sample_hold 5
+1 Vin
+3 clock
+4 VSS
+6 VDD
+7 Output

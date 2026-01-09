@@ -1,0 +1,16 @@
+case	"preserve"
+convertDot	"node"
+convertPin	"geometryAndText"
+hierDepth	32
+labelCase	"preserve"
+labelDepth	32
+library	"Final_Project"
+logFile	"/home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/PIPO1.LOG"
+maxVertices	2048
+pinAttNum	0
+runDir	"/home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs"
+strmFile	"/home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/3_input_NAND_GATE.gds"
+strmVersion	5
+techLib	"gpdk045"
+topCell	"3_input_NAND_GATE"
+view	"layout"

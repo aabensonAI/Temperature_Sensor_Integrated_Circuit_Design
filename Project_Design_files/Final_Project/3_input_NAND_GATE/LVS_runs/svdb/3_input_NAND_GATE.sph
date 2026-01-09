@@ -1,0 +1,16 @@
+# Placement Hierarchy File (sph)
+# 
+# 
+# 
+% invertor 4
+MNM0 MN 4
+MPM0 MP 4
+% 3_input_NAND_GATE 6
+MNM0 MN 4
+MNM7 MN 4
+MNM8 MN 4
+MPM0 MP 4
+MPM13 MP 4
+MPM14 MP 4
+XI2 invertor 4
+XI3 invertor 4

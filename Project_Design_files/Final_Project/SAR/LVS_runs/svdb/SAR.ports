@@ -1,0 +1,15 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary SAR
+B1 13 B1 507230 177990 metal1_conn
+comp_in 1 comp_in 102090 281140 metal1_conn
+VDD 2 VDD 917960 628610 metal1_conn
+B6 3 B6 296530 175780 metal1_conn
+B2 4 B2 386100 172920 metal1_conn
+clock 6 clock 938810 547630 metal1_conn
+B4 32 B4 604080 185380 metal1_conn
+B0 19 B0 673890 178430 metal1_conn
+Reset 7 Reset 115450 630650 metal1_conn
+B3 11 B3 363460 172240 metal1_conn
+B7 12 B7 234695 172160 metal1_conn
+B5 25 B5 468990 184640 metal1_conn
+VSS 38 VSS 915920 385740 metal1_conn

@@ -1,0 +1,66 @@
+# This PVS File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to PVS Debug Environment malfunction.
+# 
+"Run Directory" internal none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs
+"Current Directory" internal none /home/aabenson/project1
+"Cadence Directory" internal none /home/aabenson/project1/.cadence/
+"Job Signature" internal none IPVS_1765234436_11148
+"PVS Job Mode" internal none drc
+"GUI Flow" internal none virtuoso6
+"GUI Preset" internal none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/.preset.autosave
+"Technology Name" internal none "gpdk045_pvs"
+"Technology RuleSet" internal none "default"
+"Technology Mapping File" internal none /cadence/tools/GPDK045/gpdk045_v_6_0/pvtech.lib
+"Technology Rule File" internal none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/.technology.rul
+"PVS Version" internal none 22.22-s005
+"Binary Name" internal none pvsgui
+"PVS Build Date" internal none "Thu Jun 29 17:49:16 PDT 2023"
+"PVS Job Time" internal none 1765234438
+"DFII version" internal none 6.1.8.0
+"Run Directory" internal none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs
+"PVS Job Mode" internal none drc
+"Rule File" input text /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/.technology.rul
+"Cell Tree" output text /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/cell_tree.txt
+"Layout Scale" internal none 0.0005
+"Layout TechLib" internal none gpdk045
+"Layout Library Name" internal none Final_Project
+"Layout Cell Name" internal none Dflip_flop_RS_S
+"Layout View Name" internal none layout
+"Layout ConvertPin" internal text geometryAndText
+"Layout HierDepth" internal none 32
+"Layout MaxVertices" internal none 2048
+"Layout Top Cell" internal none Dflip_flop_RS_S
+"Layout GDSII" input none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/Dflip_flop_RS_S.gds
+"Intermediate GDSII File" output none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/Dflip_flop_RS_S.gds
+"Intermediate GDSII File creation Errors" output none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/PIPO1.LOG
+"Intermediate OASIS File creation Errors" output none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/PIPO1.LOG
+"Layout ReplaceBusBitChar" input none nil
+"Layout NoConvertHalfWidthPath" input none nil
+"Job Signature" internal none IPVS_1765234436_11148
+"Do not check rules files before run" internal none ENABLED
+"Control File" input text /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/pvsdrcctl
+"PVS Job Log" log text /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/pvsuidrc.log
+"PIPO Setup File I" internal text  /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/pipo1.setup
+"PIPO Log I" log text  /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/PIPO1.LOG
+"PIPO Output I" internal text  /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/PIPO1.OUT
+"Input Layout" input none OA: Final_Project Dflip_flop_RS_S layout
+"Output Layout Cellmap I" internal text /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/lay_cellMap.txt
+"PVS Version" internal none 22.22-s005
+"Binary Name" internal none pvsvirt
+"PVS Build Date" internal none "Thu Jun 29 17:49:16 PDT 2023"
+"PVS Job Time" internal none 1765234439
+"Cell Tree" output text /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/cell_tree.txt
+"PVS Job Mode" internal none drc
+"Rule File" input text /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/.technology.rul
+"Layout GDSII" input none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/Dflip_flop_RS_S.gds
+"DRC Summary" output text /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/Dflip_flop_RS_S.sum
+"ASCII DRC Report Database" output rdb /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/Dflip_flop_RS_S.drc_errors.ascii
+"Run Directory" internal none /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/DRC_runs/
+"UI Data" internal none ENABLED
+"PVS Mode Info" internal none DFEDGFLGMAKNPEHJJJBIIIGNNMDINFAC
+"Report MaxResults" internal none 1000
+"PVS Version" internal none 22.22-s005
+"Binary Name" internal none pvs
+"PVS Build Date" internal none "Thu Jun 29 17:49:16 PDT 2023"
+"PVS Job Time" internal none 1765234439

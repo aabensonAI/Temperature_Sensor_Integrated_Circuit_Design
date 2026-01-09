@@ -1,0 +1,17 @@
+
+/cadence/installs/PVS222/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : SAR_30293.db
+ECDB dir        : ./
+Top Cell        : SAR
+CDL netlist     : /home/aabenson/project1/Final_Project/SAR/LVS_runs/svdb/SAR.net
+Layer map file  : /home/aabenson/project1/Final_Project/SAR/LVS_runs/svdb/SAR.ecdbmap
+Text map file   : /home/aabenson/project1/Final_Project/SAR/LVS_runs/svdb/SAR.ports
+Dependency map  : SAR.lmap.perc
+Lvs file        : /home/aabenson/project1/Final_Project/SAR/LVS_runs/svdb/SAR.lvsfile
+Float net file  : .SAR.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : SAR_30293

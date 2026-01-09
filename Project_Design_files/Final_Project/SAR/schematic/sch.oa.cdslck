@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      aabenson
+HostName                       engg-helike.engg.ksu.edu
+ProcessIdentifier              23424
+ProcessCreationTime_UTC        1763669634
+ProcessCreationTime_Readable   Thu Nov 20 14:13:54 2025 CST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/aabenson/project1/Final_Project/SAR/schematic/sch.oa.cdslck
+TimeEditLocked                 Thu Nov 20 17:03:21 2025 CST

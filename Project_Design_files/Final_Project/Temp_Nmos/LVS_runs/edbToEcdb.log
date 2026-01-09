@@ -1,0 +1,17 @@
+
+/cadence/installs/PVS222/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : Temp_Nmos_16271.db
+ECDB dir        : ./
+Top Cell        : Temp_Nmos
+CDL netlist     : /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/svdb/Temp_Nmos.net
+Layer map file  : /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/svdb/Temp_Nmos.ecdbmap
+Text map file   : /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/svdb/Temp_Nmos.ports
+Dependency map  : Temp_Nmos.lmap.perc
+Lvs file        : /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/svdb/Temp_Nmos.lvsfile
+Float net file  : .Temp_Nmos.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : Temp_Nmos_16271

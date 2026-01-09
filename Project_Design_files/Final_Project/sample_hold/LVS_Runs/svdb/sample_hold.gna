@@ -1,0 +1,7 @@
+* Net aliases by cell for run: sample_hold.rep
+* THIS FILE IS GENERATED. DO NOT EDIT.
+* ==== Bound cells ==============
+* ==== Unbound cells ==============
+op_amp { 
+  Vout ( Vm )
+}

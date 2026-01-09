@@ -1,0 +1,95 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : Temp_Nmos                                    *
+* Netlisted  : Wed Nov 19 16:05:38 2025                     *
+* PVS Version: 22.22-s005 Thu Jun 29 17:49:16 PDT 2023      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(g45n1svt) _nmos1v ndiff_conn(D) poly_conn(G) ndiff_conn(S) psubstrate(B)
+*.DEVTMPLT 1 MP(g45p1svt) _pmos1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+*.DEVTMPLT 2 MP(g45pcap1) _pmoscap1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pmos1v_CDNS_763589937330                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pmos1v_CDNS_763589937330 B_tapLeft S_source_0 D_drain_1 4
+** N=5 EP=4 FDC=1
+M0 D_drain_1 4 S_source_0 B_tapLeft g45p1svt L=4.5e-08 W=3.6e-07 AD=5.04e-14 AS=5.04e-14 PD=1e-06 PS=1e-06 fw=3.6e-07 sa=1.4e-07 sb=1.4e-07 sca=104.894 scb=0.0738394 scc=0.0118858 $X=0 $Y=0 $dt=1
+.ends pmos1v_CDNS_763589937330
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pmoscap1v_CDNS_763589937334                     *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pmoscap1v_CDNS_763589937334 B_tapLeft S_source_0 D_drain_1 4
+** N=5 EP=4 FDC=1
+M0 D_drain_1 4 S_source_0 B_tapLeft g45pcap1 L=1.9e-07 W=1.9e-07 AD=2.66e-14 AS=2.66e-14 PD=6.6e-07 PS=6.6e-07 $X=0 $Y=0 $dt=2
+.ends pmoscap1v_CDNS_763589937334
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos1v_CDNS_763589937335                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos1v_CDNS_763589937335 S_source_0 D_drain_1 3 4
+** N=4 EP=4 FDC=1
+M0 D_drain_1 3 S_source_0 4 g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=2.88e-14 PD=6.4e-07 PS=6.8e-07 fw=1.8e-07 sa=3.45e-07 sb=1.4e-07 sca=8.7031 scb=0.00684191 scc=0.000137816 $X=0 $Y=0 $dt=0
+.ends nmos1v_CDNS_763589937335
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos1v_CDNS_763589937336                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos1v_CDNS_763589937336 B_tapLeft S_source_0 3
+** N=3 EP=3 FDC=1
+M0 3 3 S_source_0 B_tapLeft g45n1svt L=4.5e-08 W=1.8e-07 AD=2.88e-14 AS=2.52e-14 PD=6.8e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=3.45e-07 sca=8.7031 scb=0.00684191 scc=0.000137816 $X=0 $Y=0 $dt=0
+.ends nmos1v_CDNS_763589937336
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: op_amp                                          *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt op_amp VSS Vp VDD Vm Vout
+** N=14 EP=5 FDC=13
+X12 VDD 9 VDD VSS pmos1v_CDNS_763589937330 $T=1130 1270 0 0 $X=290 $Y=1070
+X13 VDD VDD 10 11 pmos1v_CDNS_763589937330 $T=2130 6130 0 180 $X=1620 $Y=5210
+X14 VDD VDD 7 11 pmos1v_CDNS_763589937330 $T=4710 5480 0 0 $X=3870 $Y=5280
+X15 VDD VDD Vout 7 pmos1v_CDNS_763589937330 $T=4400 3460 0 180 $X=3890 $Y=2540
+X22 7 7 7 Vout pmoscap1v_CDNS_763589937334 $T=7180 5910 0 90 $X=6600 $Y=4940
+X23 6 9 14 VSS nmos1v_CDNS_763589937335 $T=2640 1840 0 90 $X=2080 $Y=1480
+X24 VSS VSS 6 nmos1v_CDNS_763589937336 $T=2640 1430 0 90 $X=2080 $Y=540
+M0 8 Vp 7 VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=2.52e-14 PD=6.4e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=1.4e-07 sca=4.69361 scb=0.00066353 scc=5.63882e-07 $X=2280 $Y=3170 $dt=0
+M1 10 Vm 8 VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=2.52e-14 PD=6.4e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=1.4e-07 sca=7.77218 scb=0.00540524 scc=6.51183e-05 $X=2280 $Y=4360 $dt=0
+M2 12 6 VSS VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=1.08e-14 AS=2.52e-14 PD=4.8e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=2.45e-07 sca=7.14119 scb=0.00429396 scc=3.818e-05 $X=3940 $Y=1630 $dt=0
+M3 8 14 12 VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=1.08e-14 PD=6.4e-07 PS=4.8e-07 fw=1.8e-07 sa=2.45e-07 sb=1.4e-07 sca=10.084 scb=0.00943385 scc=0.000241993 $X=3940 $Y=1840 $dt=0
+M4 13 6 VSS VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=1.08e-14 AS=2.52e-14 PD=4.8e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=2.45e-07 sca=5.57124 scb=0.00243862 scc=2.12129e-05 $X=5040 $Y=1630 $dt=0
+M5 Vout 14 13 VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=1.08e-14 PD=6.4e-07 PS=4.8e-07 fw=1.8e-07 sa=2.45e-07 sb=1.4e-07 sca=7.20615 scb=0.00529412 scc=0.000134443 $X=5040 $Y=1840 $dt=0
+.ends op_amp
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos1v_CDNS_763589937337                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos1v_CDNS_763589937337 S_source_0 D_drain_1 3
+** N=3 EP=3 FDC=1
+M0 D_drain_1 3 S_source_0 D_drain_1 g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=2.52e-14 PD=6.4e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=1.4e-07 sca=3.60879 scb=0.000119456 scc=3.93407e-09 $X=0 $Y=0 $dt=0
+.ends nmos1v_CDNS_763589937337
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos1v_CDNS_763589937338                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos1v_CDNS_763589937338 B D_drain_1
+** N=2 EP=2 FDC=1
+M0 D_drain_1 D_drain_1 B B g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=2.52e-14 PD=6.4e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=1.4e-07 sca=4.06169 scb=0.0002681 scc=4.42885e-08 $X=0 $Y=0 $dt=0
+.ends nmos1v_CDNS_763589937338
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: Temp_Nmos                                       *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt Temp_Nmos FB_in VDD VSS Vtemp
+** N=19 EP=4 FDC=21
+X17 VDD VDD 1 8 pmos1v_CDNS_763589937330 $T=1220 4900 0 0 $X=380 $Y=4700
+X18 VDD VDD 2 2 pmos1v_CDNS_763589937330 $T=3420 4840 0 0 $X=2580 $Y=4640
+X19 VDD VDD 4 4 pmos1v_CDNS_763589937330 $T=6110 4900 0 0 $X=5270 $Y=4700
+X20 VSS 1 VDD FB_in Vtemp op_amp $T=7550 510 0 0 $X=7550 $Y=530
+X21 10 VSS 3 nmos1v_CDNS_763589937337 $T=3380 1780 0 0 $X=2960 $Y=1580
+X22 VSS 3 nmos1v_CDNS_763589937338 $T=6200 2130 0 180 $X=5690 $Y=1570
+M0 1 1 VSS VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=2.52e-14 PD=6.4e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=1.4e-07 sca=3.60879 scb=0.000119456 scc=3.93407e-09 $X=1390 $Y=1630 $dt=0
+M1 2 11 10 VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=2.52e-14 PD=6.4e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=1.4e-07 sca=5.65213 scb=0.00178926 scc=6.10728e-06 $X=3570 $Y=3350 $dt=0
+M2 4 11 3 VSS g45n1svt L=4.5e-08 W=1.8e-07 AD=2.52e-14 AS=2.52e-14 PD=6.4e-07 PS=6.4e-07 fw=1.8e-07 sa=1.4e-07 sb=1.4e-07 sca=5.50859 scb=0.00159192 scc=4.64859e-06 $X=6110 $Y=3380 $dt=0
+.ends Temp_Nmos

@@ -1,0 +1,6 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary Temp_Nmos
+Vtemp 6 Vtemp -350 4000 metal1_conn
+VSS 9 VSS 3965 760 metal1_conn
+VDD 7 VDD 1350 8000 metal1_conn
+FB_in 5 FB_in -350 6800 metal1_conn

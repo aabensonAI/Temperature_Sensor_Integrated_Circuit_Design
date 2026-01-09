@@ -1,0 +1,5 @@
+clocked_comp_2
+
+clocked_comp_2
+	invertor
+

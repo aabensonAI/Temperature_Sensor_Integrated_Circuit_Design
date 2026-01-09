@@ -1,0 +1,16 @@
+case	"preserve"
+convertDot	"node"
+convertPin	"geometry"
+hierDepth	32
+labelCase	"preserve"
+labelDepth	32
+library	"Final_Project"
+logFile	"/home/aabenson/project1/Final_Project/sample_hold/PIPO1.LOG"
+maxVertices	2048
+pinAttNum	0
+runDir	"/home/aabenson/project1/Final_Project/sample_hold"
+strmFile	"/home/aabenson/project1/Final_Project/sample_hold/sample_hold.gds"
+strmVersion	5
+techLib	"gpdk045"
+topCell	"sample_hold"
+view	"layout"

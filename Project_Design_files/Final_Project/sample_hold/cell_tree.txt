@@ -1,0 +1,10 @@
+sample_hold
+
+T_Gate
+	invertor
+
+sample_hold
+	op_amp
+	invertor
+	T_Gate
+

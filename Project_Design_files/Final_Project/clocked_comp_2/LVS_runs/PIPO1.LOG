@@ -1,0 +1,79 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 08/17/2021 19:22 (cpgsrv12) $
+          : sub-version  IC6.1.8-64b.500.20 
+Started at: 21-Nov-2025  14:30:45
+User Name : aabenson
+Host Name : engg-helike
+Directory : /home/aabenson/project1
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+INFO (XSTRM-217): Reading the layer map file, /home/cadence/tools/GPDK045/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+INFO (XSTRM-162): You have not used the viaMap option. If the OpenAccess design has native oaVia instances, use the -viaMap option for preserving oaVia instances in a Stream Out - Stream In round trip. Using the -viaMap option improves performance and VM usage of applications using the Streamed-In design.  For details on the viaMap option, refer to the "Design Data Translator's Reference" guide for XStream.
+
+Summary of Options :
+library                                 Final_Project
+strmFile                                /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs/clocked_comp_2.gds
+topCell                                 clocked_comp_2
+view                                    layout
+runDir                                  /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs
+logFile                                 /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs/PIPO1.LOG
+techLib                                 gpdk045
+hierDepth                               32
+maxVertices                             2048
+layerMap                                /home/cadence/tools/GPDK045/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+userSkillFile                           /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs/strmout.il
+labelDepth                              32
+case                                    Preserve
+convertDot                              node
+convertPin                              geometryAndText
+
+INFO (XSTRM-223): 1. Translating stdVia gpdk045/M1_PO/layout as STRUCTURE M1_PO_CDNS_763757045620.
+INFO (XSTRM-223): 2. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_763757045621.
+INFO (XSTRM-223): 3. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763757045620.
+INFO (XSTRM-223): 4. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763757045621.
+INFO (XSTRM-223): 5. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_763757045622.
+INFO (XSTRM-223): 6. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_763757045623.
+INFO (XSTRM-223): 7. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763757045624.
+INFO (XSTRM-223): 8. Translating cellView project1/invertor/layout as STRUCTURE invertor.
+INFO (XSTRM-223): 9. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_763757045625.
+INFO (XSTRM-223): 10. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763757045626.
+INFO (XSTRM-223): 11. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763757045627.
+INFO (XSTRM-223): 12. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_763757045628.
+INFO (XSTRM-223): 13. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_763757045629.
+INFO (XSTRM-223): 14. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_7637570456210.
+INFO (XSTRM-223): 15. Translating cellView gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_7637570456211.
+INFO (XSTRM-223): 16. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_7637570456212.
+INFO (XSTRM-223): 17. Translating cellView gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_7637570456213.
+INFO (XSTRM-223): 18. Translating cellView Final_Project/clocked_comp_2/layout as STRUCTURE clocked_comp_2.
+INFO (XSTRM-180): You have not used the objectMap option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the objectMap option to translate/preserve these objects using XStream. For details on the objectMap option, refer to the "Design Data Translator's Reference" guide for XStream.
+
+Summary of Objects Translated:
+	Scalar Instances:                       20
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  0
+	Rectangles:                             334
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           40
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               174
+	Text:                                   0
+	TextDisplay:                            0
+	Cells:                                  18
+
+Elapsed Time: 0.4s   User Time: 0.3s   CPU Time: 0.1s   Peak VM: 7344KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '0' warning(s) found.

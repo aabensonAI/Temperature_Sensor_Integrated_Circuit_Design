@@ -1,0 +1,17 @@
+
+/cadence/installs/PVS222/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : clocked_comp_2_12573.db
+ECDB dir        : ./
+Top Cell        : clocked_comp_2
+CDL netlist     : /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs/svdb/clocked_comp_2.net
+Layer map file  : /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs/svdb/clocked_comp_2.ecdbmap
+Text map file   : /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs/svdb/clocked_comp_2.ports
+Dependency map  : clocked_comp_2.lmap.perc
+Lvs file        : /home/aabenson/project1/Final_Project/clocked_comp_2/LVS_runs/svdb/clocked_comp_2.lvsfile
+Float net file  : .clocked_comp_2.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : clocked_comp_2_12573

@@ -1,0 +1,34 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   22.22-s005
+#####  NVN Run Start                 :   Thu Nov 20 22:43:19 2025
+#####  ERC Summary File              :   3_input_NAND_GATE.sum
+#####  Extraction Report File        :   3_input_NAND_GATE.rep
+#####  Comparison Report File        :   3_input_NAND_GATE.rep.cls
+#####  Top Cell                      :   3_input_NAND_GATE  <vs>  3_input_NAND_GATE
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   Final_Project 3_input_NAND_GATE layout
+#####  Schematic File                :   /home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/3_input_NAND_GATE.cdl (cdl)
+#####  Rules File                    :   /home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/.technology.rul
+#####  Pin Swap File                 :   3_input_NAND_GATE.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 0s - (0s)
+#####  Extraction Exec Time          :   0h 0m 1s - (1s)
+#####  Extraction Peak Memory Usage  :   28.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 2s - (2s)                 
+#####  NVN Peak Memory Usage         :   295.11MB
+#####  LVS Total CPU Time            :   0h 0m 0s - (0s)                 
+#####  LVS Total Exec Time           :   0h 0m 3s - (3s)                 
+#####  LVS Total Peak Memory Usage   :   295.11MB
+#####  
+##############################################################################################################
+
+

@@ -1,0 +1,75 @@
+# This PVS File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to PVS Debug Environment malfunction.
+# 
+"Run Directory" internal none /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs
+"Current Directory" internal none /home/aabenson/project1
+"Cadence Directory" internal none /home/aabenson/project1/.cadence/
+"Job Signature" internal none IPVS_1763589934_14758
+"PVS Job Mode" internal none lvs
+"GUI Flow" internal none virtuoso6
+"GUI Preset" internal none /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/.preset.autosave
+"Technology Name" internal none "gpdk045_pvs"
+"Technology RuleSet" internal none "default"
+"Technology Mapping File" internal none /cadence/tools/GPDK045/gpdk045_v_6_0/pvtech.lib
+"Technology Rule File" internal none /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/.technology.rul
+"PVS Version" internal none 22.22-s005
+"Binary Name" internal none pvsgui
+"PVS Build Date" internal none "Thu Jun 29 17:49:16 PDT 2023"
+"PVS Job Time" internal none 1763589936
+"DFII version" internal none 6.1.8.0
+"Rule File" input text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/.technology.rul
+"Layout Scale" internal none 0.0005
+"Layout TechLib" internal none gpdk045
+"Layout Library Name" internal none Final_Project
+"Layout Cell Name" internal none Temp_Nmos
+"Layout View Name" internal none layout
+"Layout ConvertPin" internal text geometryAndText
+"Layout HierDepth" internal none 32
+"Layout MaxVertices" internal none 2048
+"Layout Top Cell" internal none Temp_Nmos
+"Layout GDSII" input none /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/Temp_Nmos.gds
+"Intermediate GDSII File" output none /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/Temp_Nmos.gds
+"Intermediate GDSII File creation Errors" output none /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/PIPO1.LOG
+"Intermediate OASIS File creation Errors" output none /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/PIPO1.LOG
+"Layout ReplaceBusBitChar" input none nil
+"Layout NoConvertHalfWidthPath" input none nil
+"Schematic Library Name" internal none Final_Project
+"Schematic Cell Name" internal none Temp_Nmos
+"Schematic View Name" internal none schematic
+"Schematic Top Cell" internal none Temp_Nmos
+"Schematic Netlist" input text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/Temp_Nmos.cdl
+"Extracted Spice File" output text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/Temp_Nmos.spi
+"Quantus QRC Data" internal none ENABLED
+"Do not check rules files before run" internal none ENABLED
+"Control File" input text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/pvslvsctl
+"CDL Out Stop List" internal text auLvs
+"CDL Out View List" internal text auLvs schematic
+"PVS Job Log" log text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/pvsuilvs.log
+"PIPO Setup File I" internal text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/pipo1.setup
+"PIPO Log I" log text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/PIPO1.LOG
+"PIPO Output I" internal text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/PIPO1.OUT
+"Input Layout" input none OA: Final_Project Temp_Nmos layout
+"Input Schematic" input none OA: Final_Project Temp_Nmos schematic
+"Output Layout Cellmap I" internal text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/lay_cellMap.txt
+"Binary Name" internal none pvsvirt
+"Comparison Report" output cls /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/Temp_Nmos.rep.cls
+"Extraction Report" output erc /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/Temp_Nmos.rep
+"Mask SVDB Directory" internal none /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/svdb
+"QRC Top Cell" internal none Temp_Nmos
+"LVS Report Options" internal none -none
+"SCONNECT RDB" output rdb /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/Temp_Nmos.softchk
+"ERC Summary" output text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/Temp_Nmos.sum
+"Extraction Result" internal none WARNINGS
+"ERC Result" internal none EMPTY
+"UI Data" internal none ENABLED
+"PVS Mode Info" internal none KKLBEBGNIOLGDADBNIIJEONMJMFMOKBM
+"Report MaxResults" internal none 1000
+"Binary Name" internal none pvs
+"Schematic Netlist" input text /home/aabenson/project1/Final_Project/Temp_Nmos/LVS_runs/netlist
+"Comparison Result" internal none MISMATCH
+"LVS Run Name" internal none Temp_Nmos.rep
+"PVS Version" internal none 22.22-s005
+"Binary Name" internal none pvsnvn
+"PVS Build Date" internal none "Thu Jun 29 17:49:16 PDT 2023"
+"PVS Job Time" internal none 1763589942

@@ -1,0 +1,9 @@
+(
+  ( nil 
+    repList  " auLvs schematic"
+    stopList " auLvs"
+  )
+  ( model
+    ("Final_Project/Temp_Nmos/schematic" "Temp_Nmos")
+  )
+)

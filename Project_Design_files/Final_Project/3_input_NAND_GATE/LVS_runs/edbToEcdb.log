@@ -1,0 +1,17 @@
+
+/cadence/installs/PVS222/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : 3_input_NAND_GATE_2869.db
+ECDB dir        : ./
+Top Cell        : 3_input_NAND_GATE
+CDL netlist     : /home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/svdb/3_input_NAND_GATE.net
+Layer map file  : /home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/svdb/3_input_NAND_GATE.ecdbmap
+Text map file   : /home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/svdb/3_input_NAND_GATE.ports
+Dependency map  : 3_input_NAND_GATE.lmap.perc
+Lvs file        : /home/aabenson/project1/Final_Project/3_input_NAND_GATE/LVS_runs/svdb/3_input_NAND_GATE.lvsfile
+Float net file  : .3_input_NAND_GATE.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : 3_input_NAND_GATE_2869

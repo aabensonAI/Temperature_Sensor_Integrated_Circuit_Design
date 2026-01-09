@@ -1,0 +1,11 @@
+(
+  ( nil 
+    repList  " auLvs schematic"
+    stopList " auLvs"
+  )
+  ( model
+    ("Final_Project/3_input_NAND_GATE/schematic" "3_input_NAND_GATE")
+    ("Final_Project/Dflip_flop_RS_S/schematic" "Dflip_flop_RS_S")
+    ("project1/invertor/schematic" "invertor")
+  )
+)

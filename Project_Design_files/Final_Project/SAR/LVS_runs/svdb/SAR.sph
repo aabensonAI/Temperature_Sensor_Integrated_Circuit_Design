@@ -1,0 +1,42 @@
+# Placement Hierarchy File (sph)
+# 
+# 
+# 
+% invertor 4
+MNM0 MN 4
+MPM0 MP 4
+% 3_input_NAND_GATE 6
+MNM0 MN 4
+MNM7 MN 4
+MNM8 MN 4
+MPM0 MP 4
+MPM13 MP 4
+MPM14 MP 4
+XI2 invertor 4
+XI3 invertor 4
+% Dflip_flop_RS_S 8
+XI0 3_input_NAND_GATE 6
+XI1 3_input_NAND_GATE 6
+XI2 3_input_NAND_GATE 6
+XI3 3_input_NAND_GATE 6
+XI4 3_input_NAND_GATE 6
+XI5 3_input_NAND_GATE 6
+% SAR 13
+XI0 Dflip_flop_RS_S 8
+XI1 Dflip_flop_RS_S 8
+XI10 Dflip_flop_RS_S 8
+XI11 Dflip_flop_RS_S 8
+XI12 Dflip_flop_RS_S 8
+XI13 Dflip_flop_RS_S 8
+XI14 Dflip_flop_RS_S 8
+XI15 Dflip_flop_RS_S 8
+XI16 Dflip_flop_RS_S 8
+XI17 Dflip_flop_RS_S 8
+XI2 Dflip_flop_RS_S 8
+XI3 Dflip_flop_RS_S 8
+XI4 Dflip_flop_RS_S 8
+XI5 Dflip_flop_RS_S 8
+XI6 Dflip_flop_RS_S 8
+XI7 Dflip_flop_RS_S 8
+XI8 Dflip_flop_RS_S 8
+XI9 Dflip_flop_RS_S 8

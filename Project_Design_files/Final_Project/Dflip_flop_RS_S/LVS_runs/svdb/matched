@@ -1,0 +1,34 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   22.22-s005
+#####  NVN Run Start                 :   Mon Dec  8 16:55:09 2025
+#####  ERC Summary File              :   Dflip_flop_RS_S.sum
+#####  Extraction Report File        :   Dflip_flop_RS_S.rep
+#####  Comparison Report File        :   Dflip_flop_RS_S.rep.cls
+#####  Top Cell                      :   Dflip_flop_RS_S  <vs>  Dflip_flop_RS_S
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   Final_Project Dflip_flop_RS_S layout
+#####  Schematic File                :   /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/Dflip_flop_RS_S.cdl (cdl)
+#####  Rules File                    :   /home/aabenson/project1/Final_Project/Dflip_flop_RS_S/LVS_runs/.technology.rul
+#####  Pin Swap File                 :   Dflip_flop_RS_S.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 0s - (0s)
+#####  Extraction Exec Time          :   0h 0m 1s - (1s)
+#####  Extraction Peak Memory Usage  :   28.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 1s - (1s)                 
+#####  NVN Peak Memory Usage         :   300.43MB
+#####  LVS Total CPU Time            :   0h 0m 0s - (0s)                 
+#####  LVS Total Exec Time           :   0h 0m 2s - (2s)                 
+#####  LVS Total Peak Memory Usage   :   300.43MB
+#####  
+##############################################################################################################
+
+

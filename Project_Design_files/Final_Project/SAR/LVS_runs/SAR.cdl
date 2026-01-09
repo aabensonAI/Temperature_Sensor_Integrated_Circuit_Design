@@ -1,0 +1,94 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Nov 20 22:02:41 2025 *
+***********************************************************
+
+
+*pvsViewList = auLvs schematic
+*pvsStopList = ("auLvs")
+*pvsSimName  = auLvs
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+
+
+.subckt invertor A VDD VSS Y
+*PVSCELL netlisted from project1 invertor schematic
+  MNM0 Y A VSS VSS g45n1svt m=1 l=45n w=180n
+  MPM0 Y A VDD VDD g45p1svt m=1 l=45n w=800n
+.ends invertor
+
+
+.subckt 3_input_NAND_GATE A B C VDD VSS Y
+*PVSCELL netlisted from Final_Project 3_input_NAND_GATE schematic
+  MNM0 net2 A net1 VSS g45n1svt m=1 l=45n w=180n
+  MNM7 net1 B net3 VSS g45n1svt m=1 l=45n w=180n
+  MNM8 net3 C VSS VSS g45n1svt m=1 l=45n w=180n
+  MPM0 net2 A VDD VDD g45p1svt m=1 l=45n w=600n
+  MPM13 net2 B VDD VDD g45p1svt m=1 l=45n w=600n
+  MPM14 net2 C VDD VDD g45p1svt m=1 l=45n w=600n
+  XI2 invertor $PINS A=net2 VDD=VDD VSS=VSS Y=net4
+  XI3 invertor $PINS A=net4 VDD=VDD VSS=VSS Y=Y
+.ends 3_input_NAND_GATE
+
+
+.subckt Dflip_flop_RS_S Clear_bar Data Preset_bar Q Q_bar VDD VSS clock
+*PVSCELL netlisted from Final_Project Dflip_flop_RS_S schematic
+  XI0 3_input_NAND_GATE $PINS A=Preset_bar B=net4 C=net2 VDD=VDD VSS=VSS Y=net1
+  XI1 3_input_NAND_GATE $PINS A=net1 B=Clear_bar C=clock VDD=VDD VSS=VSS Y=net2
+  XI2 3_input_NAND_GATE $PINS A=net2 B=clock C=net4 VDD=VDD VSS=VSS Y=net3
+  XI3 3_input_NAND_GATE $PINS A=Preset_bar B=net2 C=Q_bar VDD=VDD VSS=VSS
++  Y=Q
+  XI4 3_input_NAND_GATE $PINS A=Q B=Clear_bar C=net3 VDD=VDD VSS=VSS Y=Q_bar
+  XI5 3_input_NAND_GATE $PINS A=net3 B=Clear_bar C=Data VDD=VDD VSS=VSS Y=net4
+.ends Dflip_flop_RS_S
+
+
+.subckt SAR B0 B1 B2 B3 B4 B5 B6 B7 Reset VDD VSS clock comp_in
+*PVSCELL netlisted from Final_Project SAR schematic
+  XI0 Dflip_flop_RS_S $PINS Clear_bar=VDD Data=VSS Preset_bar=Reset Q=net14
++  Q_bar=net40 VDD=VDD VSS=VSS clock=clock
+  XI1 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=net14 Preset_bar=VDD Q=net16
++  Q_bar=net50 VDD=VDD VSS=VSS clock=clock
+  XI10 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net50
++  Q=B6 Q_bar=net4 VDD=VDD VSS=VSS clock=B5
+  XI11 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net41
++  Q=B5 Q_bar=net5 VDD=VDD VSS=VSS clock=B4
+  XI12 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net2
++  Q=B4 Q_bar=net7 VDD=VDD VSS=VSS clock=B3
+  XI13 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net17
++  Q=B3 Q_bar=net6 VDD=VDD VSS=VSS clock=B2
+  XI14 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net43
++  Q=B2 Q_bar=net35 VDD=VDD VSS=VSS clock=B1
+  XI15 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net44
++  Q=B1 Q_bar=net8 VDD=VDD VSS=VSS clock=B0
+  XI16 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net12
++  Q=B0 Q_bar=net9 VDD=VDD VSS=VSS clock=net38
+  XI17 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net25
++  Q=net38 Q_bar=net11 VDD=VDD VSS=VSS clock=net10
+  XI2 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=net16 Preset_bar=VDD Q=net45
++  Q_bar=net41 VDD=VDD VSS=VSS clock=clock
+  XI3 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=net45 Preset_bar=VDD Q=net20
++  Q_bar=net2 VDD=VDD VSS=VSS clock=clock
+  XI4 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=net20 Preset_bar=VDD Q=net22
++  Q_bar=net17 VDD=VDD VSS=VSS clock=clock
+  XI5 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=net22 Preset_bar=VDD Q=net24
++  Q_bar=net43 VDD=VDD VSS=VSS clock=clock
+  XI6 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=net24 Preset_bar=VDD Q=net26
++  Q_bar=net44 VDD=VDD VSS=VSS clock=clock
+  XI7 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=net26 Preset_bar=VDD Q=net29
++  Q_bar=net12 VDD=VDD VSS=VSS clock=clock
+  XI8 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=net29 Preset_bar=VDD Q=net31
++  Q_bar=net25 VDD=VDD VSS=VSS clock=clock
+  XI9 Dflip_flop_RS_S $PINS Clear_bar=Reset Data=comp_in Preset_bar=net40
++  Q=B7 Q_bar=net3 VDD=VDD VSS=VSS clock=B6
+.ends SAR
+
+
+***********************************************************
+*             Completed at Nov 20 22:02:42 2025           *
+***********************************************************

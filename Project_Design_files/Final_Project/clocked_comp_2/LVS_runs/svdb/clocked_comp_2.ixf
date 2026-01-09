@@ -1,0 +1,26 @@
+# XXXX: Instance Cross Reference (ixf) (File format 1)
+# XXXX: Layout Primary clocked_comp_2
+# XXXX: End of header.
+% MN 4 MN 4
+% MP 4 MP 4
+% clocked_comp_2 6 clocked_comp_2 6
+0 X42/X1/M0 0 XI49/MNM0  
+0 X42/X2/M0 0 XI49/MPM0  
+0 X43/X1/M0 0 XI50/MNM0  
+0 X43/X2/M0 0 XI50/MPM0  
+0 X48/M0 0 MNM17  
+0 X41/M0 0 MNM18  
+0 X44/M0 0 MNM19  
+0 X50/M0 0 MNM20  
+0 X55/M0 0 MNM3  
+0 X49/M0 0 MNM4  
+0 X56/M0 0 MNM5  
+0 X45/M0 0 MNM7  
+0 X52/M0 0 MPM13  
+0 X51/M0 0 MPM15  
+0 X39/M0 0 MPM16  
+0 X47/M0 0 MPM18  
+0 X46/M0 0 MPM19  
+0 X53/M0 0 MPM2  
+0 X54/M0 0 MPM3  
+0 X40/M0 0 MPM4  
